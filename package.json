@@ -1,0 +1,11 @@
+{
+    "name": "uniapp-news-demo",
+    "version": "1.0.0",
+    "description": "UniApp 新闻列表+详情页案例",
+    "scripts": {
+        "dev:h5": "echo '请使用 HBuilderX 编译'",
+        "build:h5": "echo '请使用 HBuilderX 编译'"
+    },
+    "author": "",
+    "license": "MIT"
+}
